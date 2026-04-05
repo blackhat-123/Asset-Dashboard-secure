@@ -1,0 +1,93 @@
+[
+  {
+    "id": "AGS0001",
+    "name": "dell",
+    "user": "anmol",
+    "dept": "sales",
+    "company": "ags",
+    "contact": "123",
+    "notes": "",
+    "updated_at": "2026-04-05T13:06:46.234439",
+    "created_at": "2026-04-05T12:41:07.438865",
+    "employee_id": "",
+    "ram": "",
+    "rom": "",
+    "serial_number": "",
+    "bitdefender_installed": "Yes",
+    "policy_name": ""
+  },
+  {
+    "id": "AGS0002",
+    "name": "hp",
+    "user": "santosh",
+    "dept": "sales",
+    "company": "",
+    "contact": "",
+    "notes": "",
+    "updated_at": "2026-04-05T12:41:37.294633",
+    "created_at": "2026-04-05T12:41:37.294640"
+  },
+  {
+    "id": "AGS0003",
+    "name": "adfdf",
+    "user": "adfadf",
+    "dept": "",
+    "company": "sf",
+    "contact": "",
+    "notes": "sdf",
+    "updated_at": "2026-04-05T12:43:32.118572",
+    "created_at": "2026-04-05T12:43:32.118578"
+  },
+  {
+    "id": "AGS0004",
+    "name": "asdf",
+    "user": "df",
+    "dept": "",
+    "company": "sdf",
+    "contact": "",
+    "notes": "",
+    "updated_at": "2026-04-05T12:43:59.387585",
+    "created_at": "2026-04-05T12:43:59.387590"
+  },
+  {
+    "id": "AGS0005",
+    "name": "adf",
+    "user": "adf",
+    "dept": "",
+    "company": "",
+    "contact": "",
+    "notes": "",
+    "updated_at": "2026-04-05T12:44:37.505882",
+    "created_at": "2026-04-05T12:44:37.505889"
+  },
+  {
+    "id": "AGS0006",
+    "name": "dell",
+    "user": "anmol",
+    "employee_id": "",
+    "dept": "sales",
+    "ram": "",
+    "rom": "",
+    "serial_number": "",
+    "bitdefender_installed": "No",
+    "policy_name": "",
+    "notes": "",
+    "updated_at": "2026-04-05T13:07:12.819334",
+    "created_at": "2026-04-05T13:07:12.819341"
+  },
+  {
+    "id": "AGS0007",
+    "name": "adfsdf",
+    "user": "",
+    "employee_id": "",
+    "dept": "",
+    "ram": "",
+    "rom": "",
+    "serial_number": "",
+    "bitdefender_installed": "No",
+    "policy_name": "",
+    "notes": "",
+    "updated_at": "2026-04-05T13:07:20.483611",
+    "created_at": "2026-04-05T13:07:20.483617"
+  }
+]
